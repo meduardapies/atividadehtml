@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Compras</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .cabecario {
+            background-color: darkgreen;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .titulo {
+            color: aliceblue;
+            margin: 0;
+        }
+
+        .subtitulo {
+            color: aliceblue;
+            font-size: medium;
+            margin: 5px 0 0 0;
+        }
+
+        .tabela {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 60%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background-color: darkgreen;
+            color: aliceblue;
+            text-transform: capitalize;
+        }
+
+        th, td {
+            border: 2px solid black;
+            text-align: center;
+            padding: 10px;
+        }
+
+        tbody tr:hover {
+            background-color: #cce5cc;
+        }
+
+        .marcosburro {
+            background-color: darkgreen;
+            color: grey;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .foottitle {
+            font-size: medium;
+        }
+
+        .footsub {
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cabecario">
+        <h1 class="titulo">lista de compras:</h1>
+        <h2 class="subtitulo">Itens que preciso comprar</h2>
+    </div>
+
+    <div class="tabela">
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Quantidade</th>
+                    <th>Preço</th>
+                    <th>Categoria</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Arroz</td>
+                    <td>2 kg</td>
+                    <td>R$ 8,90</td>
+                    <td>Grãos</td>
+                </tr>
+                <tr>
+                    <td>arroz</td>
+                    <td>2kg</td>
+                    <td>R$ 8,90</td>
+                    <td>Grãos</td>
+                </tr>
+                <tr>
+                    <td>arroz</td>
+                    <td>2kg</td>
+                    <td>R$ 8,90</td>
+                    <td>grãos</td>
+                </tr>
+                <tr>
+                    <td>arroz</td>
+                    <td>2kg</td>
+                    <td>R$ 8,90</td>
+                    <td>grãos</td>
+                </tr>
+                <tr>
+                    <td>arroz</td>
+                    <td>2kg</td>
+                    <td>R$ 8,90</td>
+                    <td>grãos</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <footer>
+    </footer>
+</body>
+</html>
+      
+    queryselector("tabelacompras tbody")
